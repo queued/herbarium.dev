@@ -1,1 +1,0 @@
-import{t as e}from"./track-CC4ExBj7.js";function t(t){let n=t.querySelector(`img`);return e({el:t,start:`top bottom`,end:`bottom bottom`,onProgress:e=>{n.style.transform=`translateY(${((1-e)*-14).toFixed(3)}%)`}}).then(e=>()=>{e(),n.style.transform=``})}export{t as startNight};

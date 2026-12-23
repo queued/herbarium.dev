@@ -1,0 +1,10 @@
+# Herbarium
+
+> Herbarium keeps your AI agents' skills, rules and hooks in one versioned greenhouse on your machine, and installs exact copies into every project.
+
+Herbarium keeps your skills, rules, hooks and agents in one versioned place on your machine. herb puts exact copies into each project, for Claude Code, Codex, Antigravity, Orca and Hermes.
+
+## Links
+
+- [The page](https://herbarium.dev/): what Herbarium is, and how it works
+- [The full text](https://herbarium.dev/llms-full.txt): every section of the page as Markdown

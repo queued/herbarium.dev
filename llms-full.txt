@@ -1,0 +1,84 @@
+# Herbarium
+
+> Herbarium keeps your AI agents' skills, rules and hooks in one versioned greenhouse on your machine, and installs exact copies into every project.
+
+# One greenhouse for everything your agents load.
+
+Herbarium keeps your skills, rules, hooks and agents in one versioned place on your machine. herb puts exact copies into each project, for Claude Code, Codex, Antigravity, Orca and Hermes.
+
+## You copy a skill into a project. From that day on, it drifts.
+
+I copied 83 skills from project to project by hand. They came from at least 14 repositories, the copies drifted apart, and only 20 were in a lockfile.
+
+## So I gave them one greenhouse.
+
+## See what your agents did, and decide what waits.
+
+Today lists what changed while you were away and what waits for you.
+
+The inbox lists what waits for your answer, and nothing in a project changes until you approve it.
+
+The greenhouse holds each skill, rule, hook, agent and template, with its version and the projects that use it.
+
+The Wall holds the articles, pictures, links, notes and documents you save, newest first.
+
+herb adds items to a project, installs exact versions and shows what waits.
+
+A preview of the app, before its first release.
+
+## Herbie tells you when something waits for you.
+
+A skill has a new version, a hook failed its check, a project fell behind. Herbie puts each one in the inbox, and its plant blooms until you decide.
+
+## It runs at your own address.
+
+Run Herbarium on your PC or a rented server. It answers at your domain, and so does its MCP server.
+
+- Your things stay on your machine.
+- The greenhouse is a git repository you own.
+- Every version keeps its number, so a project gets the exact copy it asked for.
+## The commands you use most
+
+- `herb init`: Starts the list of a project.
+- `herb add jury`: Installs a skill, a rule, a hook or a whole collection.
+- `herb status`: Shows versions and what waits.
+- `herb verify`: Compares your files with what was installed.
+- `herb update`: Installs newer versions, and stops at one that could break your project.
+- `herb inbox`: Lists what waits for your answer in all projects.
+- `herb publish jury`: Checks your own skill and gives it the next number.
+- `herb rollback jury@1.4.0`: Withdraws a version from every project.
+
+## Install Herbarium
+
+The install command comes with the first public release.
+
+Needs Node 24. Runs on Windows, macOS and Linux.
+
+## Questions
+
+## Questions
+
+### What is Herbarium?
+
+A private archive that runs on your own machine. Its core is a versioned greenhouse of the things AI coding tools load: skills, agents, rules, hooks, commands, templates and collections.
+
+### Which tools does it work with?
+
+Claude Code, Codex, Antigravity, Orca and Hermes. herb puts exact copies of each item where that tool expects it.
+
+### Where does my data live?
+
+On your PC or your own server, in a git repository you own. The app answers at your own domain.
+
+### What is herb?
+
+The command that adds items to a project, installs the exact versions in herb.lock.json, updates them, and checks that nothing changed.
+
+### Is it open source?
+
+Yes, from its first public release. It runs on Windows, macOS and Linux.
+
+## Herbarium is open source from its first public release.
+
+© 2026 Herbarium.
+

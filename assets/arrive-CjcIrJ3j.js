@@ -1,0 +1,1 @@
+function e(e){let t=e.getBoundingClientRect();if(t.top<window.innerHeight&&t.bottom>0)return()=>void 0;e.dataset.arrive=`wait`;let n=new IntersectionObserver(([t])=>{t.isIntersecting&&(e.dataset.arrive=`in`,n.disconnect())},{rootMargin:`0px 0px -30% 0px`});return n.observe(e),()=>{n.disconnect(),delete e.dataset.arrive}}export{e as startArrival};

@@ -8,6 +8,8 @@ Herbarium keeps your skills, rules, hooks and agents in one versioned place on y
 
 ## You copy a skill into a project. From that day on, it drifts.
 
+You fix it in one project, the next one keeps the old text, and no one can say which copy is right.
+
 I copied 83 skills from project to project by hand. They came from at least 14 repositories, the copies drifted apart, and only 20 were in a lockfile.
 
 ## So I gave them one greenhouse.
